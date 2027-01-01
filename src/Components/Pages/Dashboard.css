@@ -1,0 +1,311 @@
+
+.dashboard {
+  padding: 30px;
+  background: #f7f7fc;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Welcome Section */
+
+.dashboard-welcome {
+  background: linear-gradient(120deg, #7554d9, #a58ae9);
+  padding: 35px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 25px rgba(117, 84, 217, 0.18);
+}
+
+.welcome-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  opacity: 0.85;
+  font-weight: bold;
+}
+
+.dashboard-welcome h2 {
+  font-size: 27px;
+  margin: 12px 0;
+}
+
+.dashboard-welcome p {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.welcome-emoji {
+  font-size: 65px;
+}
+
+/* Notification Buttons */
+
+.notification-actions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.notification-actions button {
+  padding: 13px 20px;
+  border: none;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.enable-btn {
+  background: #7554d9;
+  color: white;
+}
+
+.test-btn {
+  background: white;
+  color: #7554d9;
+  border: 1px solid #e4dcf8 !important;
+}
+
+.notification-actions button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(80, 50, 140, 0.15);
+}
+
+/* Dashboard Cards */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #eeeaf5;
+  box-shadow: 0 5px 20px rgba(40, 30, 80, 0.04);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(40, 30, 80, 0.09);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.card-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 13px;
+  font-size: 23px;
+}
+
+.purple-icon {
+  background: #f0eaff;
+}
+
+.pink-icon {
+  background: #fff0f5;
+}
+
+.orange-icon {
+  background: #fff4e8;
+}
+
+.card-label {
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #aaa3b8;
+}
+
+.card h3 {
+  color: #514968;
+  font-size: 15px;
+  margin: 0 0 12px;
+}
+
+.card h1 {
+  font-size: 35px;
+  color: #30264e;
+  margin: 0 0 10px;
+}
+
+.card p {
+  font-size: 13px;
+  color: #9690a5;
+  margin: 7px 0;
+}
+
+/* Clickable Cards */
+
+.clickable-card {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.clickable-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(117, 84, 217, 0.15);
+  border-color: #d8cafa;
+}
+
+.clickable-card:active {
+  transform: scale(0.98);
+}
+
+.clickable-card:focus-visible {
+  outline: 2px solid #7554d9;
+  outline-offset: 3px;
+}
+
+/* Upcoming Birthdays Box */
+
+.dashboard-bottom {
+  margin-top: 28px;
+  padding: 23px 25px;
+  background: white;
+  border: 1px solid #eeeaf5;
+  border-radius: 15px;
+}
+
+.incoming-birthdays {
+  padding: 25px;
+}
+
+.incoming-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.incoming-header h3 {
+  color: #7554d9;
+  margin: 0;
+  font-size: 20px;
+}
+
+.incoming-header span {
+  background: #f0eaff;
+  color: #7554d9;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.incoming-birthday-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #eeeaf5;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  transition: 0.3s;
+}
+
+.incoming-birthday-item:hover {
+  background: #faf8ff;
+  border-color: #d8cafa;
+  transform: translateX(4px);
+}
+
+.incoming-user {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.incoming-icon {
+  width: 42px;
+  height: 42px;
+  background: #f0eaff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+}
+
+.incoming-user h4 {
+  margin: 0 0 5px;
+  color: #514968;
+  font-size: 14px;
+}
+
+.incoming-user p {
+  margin: 0;
+  color: #9690a5;
+  font-size: 12px;
+}
+
+.incoming-date {
+  color: #7554d9;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.no-upcoming {
+  color: #9690a5;
+  font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard {
+    padding: 15px;
+  }
+
+  .dashboard-welcome {
+    padding: 23px;
+  }
+
+  .dashboard-welcome h2 {
+    font-size: 21px;
+  }
+
+  .welcome-emoji {
+    font-size: 40px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .incoming-header h3 {
+    font-size: 16px;
+  }
+
+  .incoming-birthday-item {
+    padding: 12px;
+  }
+
+  .incoming-date {
+    font-size: 11px;
+  }
+}

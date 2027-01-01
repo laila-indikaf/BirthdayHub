@@ -1,0 +1,164 @@
+
+.calendar-page {
+  padding: 30px;
+  background: #f7f7fc;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.calendar-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.calendar-title h2 {
+  font-size: 26px;
+  color: #282342;
+  margin: 0 0 8px;
+}
+
+.calendar-title p {
+  color: #88849b;
+  margin: 0;
+}
+
+.today-btn {
+  background: #7554d9;
+  color: white;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.calendar-card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(40, 30, 80, 0.06);
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.calendar-header h3 {
+  color: #30264e;
+  font-size: 23px;
+  margin: 0 0 5px;
+}
+
+.calendar-header span {
+  color: #9993aa;
+}
+
+.calendar-navigation {
+  display: flex;
+  gap: 10px;
+}
+
+.calendar-navigation button {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #e9e5f2;
+  background: white;
+  border-radius: 9px;
+  font-size: 25px;
+  color: #7554d9;
+  cursor: pointer;
+}
+
+.calendar-navigation button:hover {
+  background: #7554d9;
+  color: white;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+.calendar-weekday {
+  text-align: center;
+  padding: 14px 5px;
+  color: #89839b;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.calendar-date {
+  min-height: 90px;
+  padding: 12px;
+  border: 1px solid #eeeaf5;
+  border-radius: 10px;
+  color: #37304e;
+  background: #fff;
+  transition: 0.2s;
+}
+
+.calendar-date:not(.empty):hover {
+  border-color: #9a7bea;
+  background: #faf8ff;
+}
+
+.calendar-date.today {
+  background: #f0eaff;
+  border: 2px solid #7554d9;
+  color: #6845c7;
+  font-weight: bold;
+}
+
+.calendar-legend {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 25px;
+  color: #817b91;
+  font-size: 13px;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.today-dot {
+  background: #7554d9;
+}
+
+.birthday-dot {
+  background: #f28ab5;
+  margin-left: 15px;
+}
+
+@media (max-width: 650px) {
+  .calendar-page {
+    padding: 15px;
+  }
+
+  .calendar-card {
+    padding: 12px;
+  }
+
+  .calendar-grid {
+    gap: 4px;
+  }
+
+  .calendar-date {
+    min-height: 55px;
+    padding: 7px;
+  }
+
+  .calendar-weekday {
+    font-size: 11px;
+    padding: 8px 2px;
+  }
+}

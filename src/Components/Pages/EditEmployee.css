@@ -1,0 +1,96 @@
+
+.add-employee {
+  padding: 30px;
+  min-height: calc(100vh - 85px);
+  background: #f8f7fc;
+}
+
+.add-employee h2 {
+  color: #30264e;
+  font-size: 25px;
+  margin: 0 0 25px;
+}
+
+.add-employee form {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid #eeeaf5;
+  box-shadow: 0 5px 18px rgba(50, 30, 90, 0.05);
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+
+  max-width: 950px;
+}
+
+.add-employee form > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.add-employee label {
+  color: #514968;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.add-employee input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #e8e3f0;
+  border-radius: 9px;
+  outline: none;
+  font-size: 13px;
+  color: #514968;
+  background: #ffffff;
+  transition: 0.3s;
+}
+
+.add-employee input:focus {
+  border-color: #9275e5;
+  box-shadow: 0 0 0 3px rgba(117, 84, 217, 0.08);
+}
+
+.add-employee input::placeholder {
+  color: #b5afc1;
+}
+
+.add-employee form button {
+  grid-column: 1 / -1;
+  justify-self: end;
+
+  padding: 13px 25px;
+  background: linear-gradient(100deg, #7554d9, #9275e5);
+  color: white;
+  border: none;
+  border-radius: 9px;
+
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-employee form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 15px rgba(117, 84, 217, 0.25);
+}
+
+@media (max-width: 650px) {
+  .add-employee {
+    padding: 18px;
+  }
+
+  .add-employee form {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .add-employee form button {
+    width: 100%;
+  }
+}
